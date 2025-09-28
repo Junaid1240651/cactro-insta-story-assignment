@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "username": "john_doe",
+    "userAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=faces",
+    "stories": [
+      {
+        "id": 1,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T10:30:00Z"
+      },
+      {
+        "id": 2,
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T11:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "username": "jane_smith",
+    "userAvatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=faces",
+    "stories": [
+      {
+        "id": 3,
+        "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T09:45:00Z"
+      },
+      {
+        "id": 4,
+        "image": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T12:00:00Z"
+      },
+      {
+        "id": 5,
+        "image": "https://images.unsplash.com/photo-1543373014-cfe4f4bc1cdf?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T13:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "username": "travel_guru",
+    "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces",
+    "stories": [
+      {
+        "id": 6,
+        "image": "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T08:20:00Z"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "username": "foodie_life",
+    "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces",
+    "stories": [
+      {
+        "id": 7,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T14:10:00Z"
+      },
+      {
+        "id": 8,
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T15:45:00Z"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "username": "adventure_seeker",
+    "userAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces",
+    "stories": [
+      {
+        "id": 9,
+        "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T16:30:00Z"
+      },
+      {
+        "id": 10,
+        "image": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T17:15:00Z"
+      },
+      {
+        "id": 11,
+        "image": "https://images.unsplash.com/photo-1543373014-cfe4f4bc1cdf?w=400&h=700&fit=crop",
+        "timestamp": "2024-01-15T18:00:00Z"
+      }
+    ]
+  }
+]
